@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Producción Documental Científica</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<header class="bg-blue-600 text-white p-4 text-center">
+  <h1 class="text-2xl font-bold">Producción Documental Científica</h1>
+</header>
+
+<main class="p-6 max-w-4xl mx-auto">
+<section class="mb-6">
+<h2 class="text-xl font-semibold">¿Qué es un documento científico?</h2>
+<p>Texto académico que comunica resultados de investigación.</p>
+</section>
+</main>
+
+<div class="fixed bottom-4 right-4 w-80 bg-white shadow-xl p-3">
+<h3 class="font-bold">Asistente IA</h3>
+<div id="chat" class="h-60 overflow-y-auto mb-2"></div>
+
+<input id="input" class="border w-full mb-2" />
+<button onclick="sendMessage()" class="bg-blue-500 text-white w-full">
+Enviar
+</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
